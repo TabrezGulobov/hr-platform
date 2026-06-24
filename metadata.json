@@ -1,0 +1,6 @@
+{
+  "name": "HR Platform",
+  "description": "Платформа поиска работы и сотрудников со встроенным чатом, видеозвонками, календарем собеседований и AI-помощником.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
